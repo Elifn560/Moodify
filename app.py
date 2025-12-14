@@ -133,3 +133,8 @@ def playlist_olustur():
     """
     
     return sonuc_html
+# app.py'ın EN ALTINA bu kısmı ekleyin
+
+if __name__ == "__main__":
+    # Portu 5001'e güncelleyin
+    app.run(port=5001, debug=True)
